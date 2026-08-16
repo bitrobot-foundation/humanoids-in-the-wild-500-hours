@@ -1,64 +1,55 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HIW-500: Humanoids In-the-Wild Dataset</title>
     <meta
       name="description"
-      content="HIW-500: Humanoids In-the-Wild Dataset for household robot learning with Unitree G1 whole-body manipulation."
-    />
-    <link rel="canonical" href="https://bitrobot-foundation.github.io/humanoids-in-the-wild-500-hours/" />
+      content="HIW-500: Humanoids In-the-Wild Dataset for household robot learning with Unitree G1 whole-body manipulation.">
+    <link rel="canonical" href="https://bitrobot-foundation.github.io/humanoids-in-the-wild-500-hours/">
 
     <!-- Open Graph -->
-    <meta property="og:type" content="website" />
-    <meta property="og:locale" content="en_US" />
-    <meta property="og:url" content="https://bitrobot-foundation.github.io/humanoids-in-the-wild-500-hours/" />
-    <meta property="og:title" content="HIW-500: Humanoids In-the-Wild Dataset | BitRobot Foundation" />
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:url" content="https://bitrobot-foundation.github.io/humanoids-in-the-wild-500-hours/">
+    <meta property="og:title" content="HIW-500: Humanoids In-the-Wild Dataset | BitRobot Foundation">
     <meta
       property="og:description"
-      content="A 500+ hour, 23K+ episode dataset for whole-body humanoid robot learning, collected with Unitree G1 teleoperation across 10+ real homes."
-    />
+      content="A 500+ hour, 23K+ episode dataset for whole-body humanoid robot learning, collected with Unitree G1 teleoperation across 10+ real homes.">
     <meta
       property="og:image"
-      content="https://bitrobot-foundation.github.io/humanoids-in-the-wild-500-hours/og-image.png"
-    />
+      content="https://bitrobot-foundation.github.io/humanoids-in-the-wild-500-hours/og-image.png">
     <meta
       property="og:image:secure_url"
-      content="https://bitrobot-foundation.github.io/humanoids-in-the-wild-500-hours/og-image.png"
-    />
-    <meta property="og:image:type" content="image/png" />
-    <meta property="og:image:width" content="1456" />
-    <meta property="og:image:height" content="686" />
+      content="https://bitrobot-foundation.github.io/humanoids-in-the-wild-500-hours/og-image.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1456">
+    <meta property="og:image:height" content="686">
     <meta
       property="og:image:alt"
-      content="HIW-500: Humanoids In-the-Wild Dataset project preview."
-    />
-    <meta property="og:site_name" content="BitRobot Foundation" />
+      content="HIW-500: Humanoids In-the-Wild Dataset project preview.">
+    <meta property="og:site_name" content="BitRobot Foundation">
 
-    <!-- Twitter/X -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:site" content="@BitRobotNetwork" />
-    <meta name="twitter:title" content="HIW-500: Humanoids In-the-Wild Dataset | BitRobot Foundation" />
+    <!-- Twitter metadata -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@BitRobotNetwork">
+    <meta name="twitter:title" content="HIW-500: Humanoids In-the-Wild Dataset | BitRobot Foundation">
     <meta
       name="twitter:description"
-      content="A 500+ hour, 23K+ episode dataset for whole-body humanoid robot learning, collected with Unitree G1 teleoperation across 10+ real homes."
-    />
+      content="A 500+ hour, 23K+ episode dataset for whole-body humanoid robot learning, collected with Unitree G1 teleoperation across 10+ real homes.">
     <meta
       name="twitter:image"
-      content="https://bitrobot-foundation.github.io/humanoids-in-the-wild-500-hours/og-image.png"
-    />
+      content="https://bitrobot-foundation.github.io/humanoids-in-the-wild-500-hours/og-image.png">
     <meta
       name="twitter:image:alt"
-      content="HIW-500: Humanoids In-the-Wild Dataset project preview."
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+      content="HIW-500: Humanoids In-the-Wild Dataset project preview.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
       href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
+      rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
   </head>
   <body>
     <header class="topbar">
@@ -71,15 +62,15 @@
     </header>
 
     <section class="hero-video" aria-label="Dataset demo video with title overlay">
-      <video id="heroVideo" autoplay loop muted playsinline preload="metadata">
-        <source src="assets/hero-preview-homie.mp4" type="video/mp4" />
+      <video id="heroVideo" data-autoplay loop muted playsinline preload="metadata" poster="og-image.png">
+        <source src="assets/hero-preview-homie.mp4" type="video/mp4">
         Your browser does not support the video tag.
       </video>
       <div class="hero-overlay">
         <div class="hero-copy-block">
           <h1>HIW-500 <span>Humanoids In-the-Wild Dataset</span></h1>
           <p>
-            An in-the-wild dataset<br />
+            An in-the-wild dataset<br>
             for whole-body humanoid robot learning.
           </p>
         </div>
@@ -93,15 +84,15 @@
       <section class="contacts stacked-section" id="contributors">
         <div class="section-body">
           <div class="section-label">Contributors</div>
-          <div class="contributor-logos" aria-label="Project contributors">
+          <div class="contributor-logos">
             <a href="https://bitrobot.ai/" aria-label="Visit BitRobot website">
-              <img src="assets/contributor/bitrobot.png" alt="BitRobot logo" />
+              <img src="assets/contributor/bitrobot.png" alt="BitRobot logo">
             </a>
             <a href="https://www.unitree.com/" aria-label="Visit Unitree website">
-              <img src="assets/contributor/unitree.png" alt="Unitree logo" />
+              <img src="assets/contributor/unitree.png" alt="Unitree logo">
             </a>
-            <a href="http://huggingface.co/" aria-label="Visit Hugging Face">
-              <img src="assets/contributor/huggingface.png" alt="Hugging Face logo" />
+            <a href="https://huggingface.co/" aria-label="Visit Hugging Face">
+              <img src="assets/contributor/huggingface.png" alt="Hugging Face logo">
             </a>
           </div>
         </div>
@@ -119,7 +110,7 @@
             The dataset is collected in real homes in Southeast Asia through <strong>human whole-body teleoperation</strong> of <strong>Unitree G1</strong>,
             providing demonstrations for mobile manipulation, bimanual interaction, and long-horizon household skills.
           </p>
-          <div class="overview-stats" aria-label="Dataset summary statistics">
+          <div class="overview-stats">
             <article>
               <strong data-count="500">0+</strong>
               <span>Hours</span>
@@ -155,10 +146,10 @@
           <div class="hardware-layout">
             <div class="hardware-board">
               <figure>
-                <img src="assets/head.jpg" alt="Head-mounted stereo camera setup on the humanoid robot" />
+                <img src="assets/head.jpg" alt="Head-mounted stereo camera setup on the humanoid robot">
               </figure>
               <figure>
-                <img src="assets/wrist.jpg" alt="Hand-mounted IR stereo camera and gripper setup" />
+                <img src="assets/wrist.jpg" alt="Hand-mounted IR stereo camera and gripper setup">
               </figure>
             </div>
             <div class="hardware-highlights">
@@ -208,8 +199,8 @@
                 </ul>
               </div>
               <figure class="data-row-media">
-                <video autoplay loop muted playsinline preload="metadata">
-                  <source src="assets/previews/head_color_stereo.mp4" type="video/mp4" />
+                <video data-autoplay loop muted playsinline preload="metadata">
+                  <source src="assets/previews/head_color_stereo.mp4" type="video/mp4">
                 </video>
               </figure>
             </article>
@@ -225,14 +216,14 @@
                 </ul>
               </div>
               <figure class="data-row-media wrist-preview-grid" aria-label="Wrist camera RGB and stereo IR previews">
-                <video autoplay loop muted playsinline preload="metadata">
-                  <source src="assets/previews/wrist_rgb.mp4" type="video/mp4" />
+                <video data-autoplay loop muted playsinline preload="metadata">
+                  <source src="assets/previews/wrist_rgb.mp4" type="video/mp4">
                 </video>
-                <video autoplay loop muted playsinline preload="metadata">
-                  <source src="assets/previews/wrist_ir_left.mp4" type="video/mp4" />
+                <video data-autoplay loop muted playsinline preload="metadata">
+                  <source src="assets/previews/wrist_ir_left.mp4" type="video/mp4">
                 </video>
-                <video autoplay loop muted playsinline preload="metadata">
-                  <source src="assets/previews/wrist_ir_right.mp4" type="video/mp4" />
+                <video data-autoplay loop muted playsinline preload="metadata">
+                  <source src="assets/previews/wrist_ir_right.mp4" type="video/mp4">
                 </video>
               </figure>
             </article>
@@ -247,8 +238,8 @@
                 </ul>
               </div>
               <figure class="data-row-media">
-                <video autoplay loop muted playsinline preload="metadata">
-                  <source src="assets/clothes_washing_episode_0001_from10s_20s_3d.mp4" type="video/mp4" />
+                <video data-autoplay loop muted playsinline preload="metadata">
+                  <source src="assets/clothes_washing_episode_0001_from10s_20s_3d.mp4" type="video/mp4">
                 </video>
               </figure>
             </article>
@@ -262,8 +253,8 @@
                 </ul>
               </div>
               <figure class="data-row-media metadata-media">
-                <video autoplay loop muted playsinline preload="metadata">
-                  <source src="assets/previews/metadata-screen-crop.mp4" type="video/mp4" />
+                <video data-autoplay loop muted playsinline preload="metadata">
+                  <source src="assets/previews/metadata-screen-crop.mp4" type="video/mp4">
                 </video>
               </figure>
             </article>
@@ -274,7 +265,7 @@
               class="text-link"
               href="https://rerun.io/viewer?url=https%3A%2F%2Fhumanoid-assets.s3.ap-southeast-1.amazonaws.com%2Fhumanoid-in-homes-live-demo.rrd"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
             >
               Open the Rerun preview in a new tab
             </a>
@@ -283,31 +274,31 @@
                 title="Rerun Web Viewer example"
                 src="https://rerun.io/viewer?url=https%3A%2F%2Fhumanoid-assets.s3.ap-southeast-1.amazonaws.com%2Fhumanoid-in-homes-live-demo.rrd"
                 loading="lazy"
-                allow="fullscreen; clipboard-read; clipboard-write"
+                allow="fullscreen"
               ></iframe>
             </div>
           </div>
           <div class="distribution-block">
             <h2>Dataset Statistics</h2>
-            <div class="coverage-grid" aria-label="Task-level dataset coverage charts">
+            <div class="coverage-grid">
               <div class="chart-card chart-card-compact">
                 <div class="chart-card-header">
                   <h3>Task Coverage</h3>
                 </div>
                 <div class="duration-chart-layout">
-                  <canvas id="taskDurationShareChart"></canvas>
+                  <canvas id="taskDurationShareChart" role="img" aria-label="Doughnut chart showing the hours represented by each task"></canvas>
                   <ul class="duration-legend" aria-label="Task duration share legend">
-                    <li data-share="22.7% · 110.0h"><i style="background: #0c6b58"></i>Building children table</li>
-                    <li data-share="14.2% · 68.8h"><i style="background: #37a18d"></i>Hang hanger</li>
-                    <li data-share="13.0% · 62.9h"><i style="background: #d92d20"></i>Clean up the room</li>
-                    <li data-share="9.6% · 46.6h"><i style="background: #f08a5d"></i>Setting the table</li>
-                    <li data-share="8.8% · 42.6h"><i style="background: #4f6f9f"></i>Restocking fridge</li>
-                    <li data-share="8.7% · 42.2h"><i style="background: #8d6cab"></i>Kitchen organization</li>
-                    <li data-share="6.2% · 30.3h"><i style="background: #c7a33a"></i>Hang keys on a hook</li>
-                    <li data-share="5.1% · 24.8h"><i style="background: #5b6472"></i>Move pillow to sofa</li>
-                    <li data-share="4.2% · 20.6h"><i style="background: #87a96b"></i>Sweep floor</li>
-                    <li data-share="4.0% · 19.3h"><i style="background: #b76e79"></i>Picking trash</li>
-                    <li data-share="3.5% · 17.2h"><i style="background: #2f80ed"></i>Clothes washing</li>
+                    <li data-share="22.7% · 110.0h"><i class="legend-swatch legend-swatch-1" aria-hidden="true"></i>Building children table</li>
+                    <li data-share="14.2% · 68.8h"><i class="legend-swatch legend-swatch-2" aria-hidden="true"></i>Hang hanger</li>
+                    <li data-share="13.0% · 62.9h"><i class="legend-swatch legend-swatch-3" aria-hidden="true"></i>Clean up the room</li>
+                    <li data-share="9.6% · 46.6h"><i class="legend-swatch legend-swatch-4" aria-hidden="true"></i>Setting the table</li>
+                    <li data-share="8.8% · 42.6h"><i class="legend-swatch legend-swatch-5" aria-hidden="true"></i>Restocking fridge</li>
+                    <li data-share="8.7% · 42.2h"><i class="legend-swatch legend-swatch-6" aria-hidden="true"></i>Kitchen organization</li>
+                    <li data-share="6.2% · 30.3h"><i class="legend-swatch legend-swatch-7" aria-hidden="true"></i>Hang keys on a hook</li>
+                    <li data-share="5.1% · 24.8h"><i class="legend-swatch legend-swatch-8" aria-hidden="true"></i>Move pillow to sofa</li>
+                    <li data-share="4.2% · 20.6h"><i class="legend-swatch legend-swatch-9" aria-hidden="true"></i>Sweep floor</li>
+                    <li data-share="4.0% · 19.3h"><i class="legend-swatch legend-swatch-10" aria-hidden="true"></i>Picking trash</li>
+                    <li data-share="3.5% · 17.2h"><i class="legend-swatch legend-swatch-11" aria-hidden="true"></i>Clothes washing</li>
                   </ul>
                 </div>
               </div>
@@ -315,26 +306,26 @@
                 <div class="chart-card-header">
                   <h3>Task Episodes</h3>
                 </div>
-                <canvas id="taskEpisodeChart"></canvas>
+                <canvas id="taskEpisodeChart" role="img" aria-label="Bar chart showing the number of episodes for each task"></canvas>
               </div>
               <div class="chart-card episode-chart-card">
                 <div class="chart-card-header">
                   <h3>Average Duration</h3>
                 </div>
-                <canvas id="taskAverageTimeChart"></canvas>
+                <canvas id="taskAverageTimeChart" role="img" aria-label="Horizontal bar chart showing the average episode duration for each task"></canvas>
               </div>
               <div class="chart-card step-chart-card">
                 <div class="chart-card-header">
                   <h3>Subtask Labels</h3>
                 </div>
-                <div class="step-summary" aria-label="Subtask label summary">
+                <div class="step-summary">
                   <article>
                     <strong>161</strong>
                     <span>Total subtask labels</span>
                   </article>
                   <article>
-                    <strong>148k+</strong>
-                    <span>Subtask annotation</span>
+                    <strong>333k+</strong>
+                    <span>Top-40 annotations</span>
                   </article>
                   <article>
                     <strong>Top 40</strong>
@@ -344,7 +335,7 @@
                 <p class="chart-note">
                   Every robot subtask is annotated with a fine-grained action label. Hover tiles for details.
                 </p>
-                <div id="stepTreemap" class="step-treemap" aria-label="Top action subtask labels treemap"></div>
+                <div id="stepTreemap" class="step-treemap"></div>
               </div>
             </div>
           </div>
@@ -355,7 +346,7 @@
         <div class="section-body">
           <div class="section-label">Roadmap</div>
           <h2>Open Source timeline</h2>
-          <div class="timeline" aria-label="Release roadmap timeline">
+          <div class="timeline">
             <article data-date="2026-06-05">
               <time datetime="2026-06">June 2026</time>
               <div>
@@ -383,7 +374,7 @@
             <a
               href="https://huggingface.co/datasets/BitRobot/HIW-500"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
             >
               View raw dataset
             </a>
@@ -392,7 +383,7 @@
             <a
               href="https://huggingface.co/datasets/BitRobot/HIW-500-LeRobot"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
             >
               View dataset in LeRobot format
             </a>
@@ -416,9 +407,9 @@
         <div class="section-body">
           <div class="section-label license-open-label">License</div>
           <p class="license-open-copy">
-            The public HIW-500 dataset is released under the <a class="license-inline-link" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">CC BY 4.0</a> license.<br />
-            <strong class="license-commercial-label">Commercial Licensing for Additional Humanoid Data</strong><br />
-            Access our growing in-the-wild humanoid dataset or request custom data collection<br />
+            The public HIW-500 dataset is released under the <a class="license-inline-link" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> license.<br>
+            <strong class="license-commercial-label">Commercial Licensing for Additional Humanoid Data</strong><br>
+            Access our growing in-the-wild humanoid dataset or request custom data collection<br>
             <a href="mailto:contact@bitrobot.ai?subject=Dataset%20Inquiry">Request Data Access</a>
           </p>
         </div>
@@ -431,26 +422,71 @@
       <a href="mailto:contact@bitrobot.ai?subject=Dataset%20Inquiry">contact@bitrobot.ai</a>
     </footer>
 
-    <script src="https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" integrity="sha384-vsrfeLOOY6KuIYKDlmVH5UiBmgIdB1oEf7p01YgWHuqmOHfZr374+odEv96n9tNC" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
     <script>
       (() => {
         const video = document.querySelector("#heroVideo");
         const toggle = document.querySelector(".video-toggle");
 
+        const prefersReducedMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches ?? false;
+        // Respect the user's motion preference before starting any media.
+
+        if (prefersReducedMotion) {
+          document.querySelectorAll("video[data-autoplay]").forEach((media) => {
+            media.removeAttribute("autoplay");
+            media.pause();
+          });
+        }
+
+        const updateVideoToggle = (isPlaying) => {
+          const icon = toggle?.querySelector("span");
+          if (!icon) return;
+          icon.textContent = isPlaying ? "II" : "▶";
+          toggle.setAttribute("aria-label", isPlaying ? "Pause video" : "Play video");
+          toggle.setAttribute("aria-pressed", String(isPlaying));
+        };
+        const playVideo = (media, onSuccess = () => {}, onFailure = () => {}) => {
+          try {
+            const playPromise = media.play();
+            if (playPromise && typeof playPromise.then === "function") {
+              playPromise.then(onSuccess).catch(onFailure);
+            } else {
+              onSuccess();
+            }
+          } catch (error) {
+            onFailure(error);
+          }
+        };
+
         if (video && toggle) {
+          const markPlaybackBlocked = () => {
+            video.dataset.playbackBlocked = "true";
+            updateVideoToggle(false);
+          };
+
+          updateVideoToggle(false);
+          if (!prefersReducedMotion) {
+            playVideo(video, () => updateVideoToggle(true), markPlaybackBlocked);
+          }
+
           toggle.addEventListener("click", () => {
             if (video.paused) {
-              video.play();
-              toggle.querySelector("span").textContent = "II";
-              toggle.setAttribute("aria-label", "Pause video");
+              delete video.dataset.playbackBlocked;
+              playVideo(video, () => updateVideoToggle(true), markPlaybackBlocked);
             } else {
               video.pause();
-              toggle.querySelector("span").textContent = "▶";
-              toggle.setAttribute("aria-label", "Play video");
+              updateVideoToggle(false);
             }
           });
         }
+
+        document.querySelectorAll("video[data-autoplay]").forEach((media) => {
+          if (media === video || prefersReducedMotion) return;
+          playVideo(media, undefined, () => {
+            media.dataset.playbackBlocked = "true";
+          });
+        });
 
         const counters = [...document.querySelectorAll("[data-count]")];
         const animateCounter = (counter) => {
@@ -475,7 +511,7 @@
           requestAnimationFrame(tick);
         };
 
-        if (counters.length) {
+        if (counters.length && "IntersectionObserver" in window) {
           const counterObserver = new IntersectionObserver(
             (entries, observer) => {
               entries.forEach((entry) => {
@@ -490,31 +526,37 @@
           counters.forEach((counter) => counterObserver.observe(counter));
         }
 
+        if (!("IntersectionObserver" in window)) {
+          counters.forEach(animateCounter);
+        }
+
         const timeline = document.querySelector(".timeline");
-        if (!timeline) return;
+        if (timeline) {
 
-        const items = [...timeline.querySelectorAll("article[data-date]")];
-        const dates = items.map((item) => new Date(`${item.dataset.date}T00:00:00`));
-        const now = new Date();
-        const start = dates[0];
-        const end = dates[dates.length - 1];
-        const total = end - start;
-        const elapsed = now - start;
-        const progress = total > 0 ? Math.min(1, Math.max(0, elapsed / total)) : 0;
+          const items = [...timeline.querySelectorAll("article[data-date]")];
+          const dates = items.map((item) => new Date(`${item.dataset.date}T00:00:00`));
+          const now = new Date();
+          const start = dates[0];
+          const end = dates[dates.length - 1];
+          const total = end - start;
+          const elapsed = now - start;
+          const progress = total > 0 ? Math.min(1, Math.max(0, elapsed / total)) : 0;
 
-        timeline.style.setProperty("--timeline-progress", `${progress * 100}%`);
+          timeline.style.setProperty("--timeline-progress", `${progress * 100}%`);
 
-        let currentIndex = -1;
-        dates.forEach((date, index) => {
-          if (now >= date) currentIndex = index;
-        });
+          let currentIndex = -1;
+          dates.forEach((date, index) => {
+            if (now >= date) currentIndex = index;
+          });
 
-        const highlightIndex = currentIndex >= 0 ? currentIndex : 0;
+          const highlightIndex = currentIndex >= 0 ? currentIndex : 0;
 
-        items.forEach((item, index) => {
-          item.classList.toggle("is-complete", now >= dates[index]);
-          item.classList.toggle("is-current", index === highlightIndex);
-        });
+          items.forEach((item, index) => {
+            item.classList.toggle("is-complete", now >= dates[index]);
+            item.classList.toggle("is-current", index === highlightIndex);
+          });
+
+          }
 
         const durationShareCanvas = document.querySelector("#taskDurationShareChart");
         const episodeCanvas = document.querySelector("#taskEpisodeChart");
@@ -810,7 +852,6 @@
 
         }
 
-        if (stepTreemap && window.d3) {
           const stepData = [
             {
                         "name": "move to table",
@@ -1023,84 +1064,177 @@
             if (lower.startsWith("organize") || lower.startsWith("sweep")) return "#c7a33a";
             return "#5b6472";
           };
+
+        if (stepTreemap) {
+          const sumValues = (items) => items.reduce((sum, item) => sum + item.value, 0);
+          const layoutTreemap = (items, x, y, width, height) => {
+            if (items.length === 1) {
+              return [{ item: items[0], x, y, width, height }];
+            }
+
+            const total = sumValues(items);
+            let splitIndex = 1;
+            let running = items[0].value;
+            let bestDifference = Math.abs(total / 2 - running);
+            for (let index = 1; index < items.length - 1; index += 1) {
+              running += items[index].value;
+              const difference = Math.abs(total / 2 - running);
+              if (difference < bestDifference) {
+                bestDifference = difference;
+                splitIndex = index + 1;
+              }
+            }
+
+            const firstItems = items.slice(0, splitIndex);
+            const secondItems = items.slice(splitIndex);
+            const firstTotal = sumValues(firstItems);
+            const gap = Math.min(3, Math.max(width, height) / 100);
+
+            if (width >= height) {
+              const availableWidth = Math.max(0, width - gap);
+              const firstWidth = availableWidth * (firstTotal / total);
+              return [
+                ...layoutTreemap(firstItems, x, y, firstWidth, height),
+                ...layoutTreemap(secondItems, x + firstWidth + gap, y, availableWidth - firstWidth, height),
+              ];
+            }
+
+            const availableHeight = Math.max(0, height - gap);
+            const firstHeight = availableHeight * (firstTotal / total);
+            return [
+              ...layoutTreemap(firstItems, x, y, width, firstHeight),
+              ...layoutTreemap(secondItems, x, y + firstHeight + gap, width, availableHeight - firstHeight),
+            ];
+          };
+
           const renderTreemap = () => {
             const rect = stepTreemap.getBoundingClientRect();
             const width = Math.max(320, rect.width);
             const height = Math.max(420, rect.height);
-            const total = stepData.reduce((sum, item) => sum + item.value, 0);
-            const root = d3
-              .hierarchy({ children: stepData })
-              .sum((d) => d.value)
-              .sort((a, b) => b.value - a.value);
+            const total = sumValues(stepData);
+            const tiles = layoutTreemap(
+              [...stepData].sort((a, b) => b.value - a.value),
+              0,
+              0,
+              width,
+              height,
+            );
+            // Render the treemap with native SVG to avoid a second visualization runtime.
+            const svgNamespace = "http://www.w3.org/2000/svg";
+            const createSvgElement = (name) => document.createElementNS(svgNamespace, name);
+            const tooltip = document.createElement("div");
+            tooltip.className = "treemap-tooltip";
+            tooltip.hidden = true;
 
-            d3.treemap().size([width, height]).paddingInner(3).round(true)(root);
-            stepTreemap.replaceChildren();
+            const svg = createSvgElement("svg");
+            svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+            svg.setAttribute("role", "img");
+            svg.setAttribute("aria-label", "Treemap of the top 40 action subtask labels");
+            const title = createSvgElement("title");
+            title.textContent = "Top 40 action subtask labels";
+            svg.append(title);
 
-            const tooltip = d3.select(stepTreemap).append("div").attr("class", "treemap-tooltip");
-            const svg = d3
-              .select(stepTreemap)
-              .append("svg")
-              .attr("viewBox", `0 0 ${width} ${height}`)
-              .attr("role", "img")
-              .attr("aria-label", "Treemap of top action subtask labels");
+            const hideTooltip = () => {
+              tooltip.hidden = true;
+              tooltip.style.opacity = "0";
+            };
+            const showTooltip = (tile, target, event) => {
+              const tileRect = target.getBoundingClientRect();
+              const containerRect = stepTreemap.getBoundingClientRect();
+              const clientX = event?.clientX ?? tileRect.left + tileRect.width / 2;
+              const clientY = event?.clientY ?? tileRect.top + tileRect.height / 2;
+              const left = Math.max(8, Math.min(clientX - containerRect.left + 12, containerRect.width - 248));
+              const top = Math.max(8, Math.min(clientY - containerRect.top + 12, containerRect.height - 90));
 
-            const nodes = svg
-              .selectAll("g")
-              .data(root.leaves())
-              .join("g")
-              .attr("transform", (d) => `translate(${d.x0},${d.y0})`);
+              tooltip.replaceChildren();
+              const name = document.createElement("strong");
+              name.textContent = tile.item.name;
+              const count = document.createElement("span");
+              count.textContent = `${tile.item.value.toLocaleString()} annotations · ${((tile.item.value / total) * 100).toFixed(1)}%`;
+              const duration = document.createElement("span");
+              duration.textContent = `Avg duration ${tile.item.avgSec.toFixed(1)}s`;
+              tooltip.append(name, count, duration);
+              tooltip.style.left = `${left}px`;
+              tooltip.style.top = `${top}px`;
+              tooltip.hidden = false;
+              tooltip.style.opacity = "1";
+            };
 
-            nodes
-              .append("rect")
-              .attr("width", (d) => d.x1 - d.x0)
-              .attr("height", (d) => d.y1 - d.y0)
-              .attr("rx", 5)
-              .attr("fill", (d) => colorForStep(d.data.name))
-              .attr("opacity", 0.88);
+            tiles.forEach((tile) => {
+              const group = createSvgElement("g");
+              const padding = 1.5;
+              const x = tile.x + padding;
+              const y = tile.y + padding;
+              const tileWidth = Math.max(0, tile.width - padding * 2);
+              const tileHeight = Math.max(0, tile.height - padding * 2);
+              group.setAttribute("transform", `translate(${x},${y})`);
+              group.setAttribute("tabindex", "0");
+              group.setAttribute("role", "img");
+              group.setAttribute("aria-label", `${tile.item.name}: ${tile.item.value.toLocaleString()} annotations; average duration ${tile.item.avgSec.toFixed(1)} seconds`);
+              group.style.cursor = "default";
 
-            nodes
-              .append("text")
-              .attr("x", 8)
-              .attr("y", 18)
-              .attr("fill", "#ffffff")
-              .attr("font-size", (d) => ((d.x1 - d.x0) > 140 && (d.y1 - d.y0) > 54 ? 12 : 10))
-              .attr("font-weight", 800)
-              .text((d) => ((d.x1 - d.x0) > 74 && (d.y1 - d.y0) > 30 ? d.data.name : ""));
+              const tileRect = createSvgElement("rect");
+              tileRect.setAttribute("width", String(tileWidth));
+              tileRect.setAttribute("height", String(tileHeight));
+              tileRect.setAttribute("rx", "5");
+              tileRect.setAttribute("fill", colorForStep(tile.item.name));
+              tileRect.setAttribute("opacity", "0.88");
+              group.append(tileRect);
 
-            nodes
-              .append("text")
-              .attr("x", 8)
-              .attr("y", 34)
-              .attr("fill", "rgba(255,255,255,0.82)")
-              .attr("font-size", 10)
-              .attr("font-weight", 700)
-              .text((d) => ((d.x1 - d.x0) > 100 && (d.y1 - d.y0) > 54 ? d.data.value.toLocaleString() : ""));
+              if (tileWidth > 74 && tileHeight > 30) {
+                const label = createSvgElement("text");
+                label.setAttribute("x", "8");
+                label.setAttribute("y", "18");
+                label.setAttribute("fill", "#ffffff");
+                label.setAttribute("font-size", tileWidth > 140 && tileHeight > 54 ? "12" : "10");
+                label.setAttribute("font-weight", "800");
+                label.textContent = tile.item.name;
+                group.append(label);
+              }
 
-            nodes
-              .on("mouseenter", (event, d) => {
-                const percent = (d.data.value / total) * 100;
-                tooltip
-                  .style("opacity", 1)
-                  .html(`<strong>${d.data.name}</strong><span>${d.data.value.toLocaleString()} annotations · ${percent.toFixed(1)}%</span>`);
-                tooltip
-                  .append("span")
-                  .text(`Avg duration ${d.data.avgSec.toFixed(1)}s`);
-                d3.select(event.currentTarget).select("rect").attr("opacity", 1);
-              })
-              .on("mousemove", (event) => {
-                const bounds = stepTreemap.getBoundingClientRect();
-                tooltip
-                  .style("left", `${event.clientX - bounds.left + 12}px`)
-                  .style("top", `${event.clientY - bounds.top + 12}px`);
-              })
-              .on("mouseleave", (event) => {
-                tooltip.style("opacity", 0);
-                d3.select(event.currentTarget).select("rect").attr("opacity", 0.88);
-              });
+              if (tileWidth > 100 && tileHeight > 54) {
+                const count = createSvgElement("text");
+                count.setAttribute("x", "8");
+                count.setAttribute("y", "34");
+                count.setAttribute("fill", "rgba(255,255,255,0.82)");
+                count.setAttribute("font-size", "10");
+                count.setAttribute("font-weight", "700");
+                count.textContent = tile.item.value.toLocaleString();
+                group.append(count);
+              }
+
+              const activate = (event) => {
+                tileRect.setAttribute("opacity", "1");
+                showTooltip(tile, group, event);
+              };
+              const deactivate = () => {
+                tileRect.setAttribute("opacity", "0.88");
+                hideTooltip();
+              };
+              group.addEventListener("pointerenter", activate);
+              group.addEventListener("pointermove", (event) => showTooltip(tile, group, event));
+              group.addEventListener("pointerleave", deactivate);
+              group.addEventListener("focus", activate);
+              group.addEventListener("blur", deactivate);
+              svg.append(group);
+            });
+
+            stepTreemap.replaceChildren(tooltip, svg);
+          };
+
+          let renderFrame = 0;
+          // Coalesce resize-triggered renders into one animation frame.
+          const scheduleTreemapRender = () => {
+            cancelAnimationFrame(renderFrame);
+            renderFrame = requestAnimationFrame(renderTreemap);
           };
 
           renderTreemap();
-          window.addEventListener("resize", renderTreemap);
+          if ("ResizeObserver" in window) {
+            new ResizeObserver(scheduleTreemapRender).observe(stepTreemap);
+          } else {
+            window.addEventListener("resize", scheduleTreemapRender, { passive: true });
+          }
         }
       })();
     </script>
