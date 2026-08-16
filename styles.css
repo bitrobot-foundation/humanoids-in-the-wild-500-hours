@@ -732,6 +732,23 @@ h3 {
   transform: translate(0, -50%);
 }
 
+
+.duration-legend .legend-swatch-1 { background: #0c6b58; }
+.duration-legend .legend-swatch-2 { background: #37a18d; }
+.duration-legend .legend-swatch-3 { background: #d92d20; }
+.duration-legend .legend-swatch-4 { background: #f08a5d; }
+.duration-legend .legend-swatch-5 { background: #4f6f9f; }
+.duration-legend .legend-swatch-6 { background: #8d6cab; }
+.duration-legend .legend-swatch-7 { background: #c7a33a; }
+.duration-legend .legend-swatch-8 { background: #5b6472; }
+.duration-legend .legend-swatch-9 { background: #87a96b; }
+.duration-legend .legend-swatch-10 { background: #b76e79; }
+.duration-legend .legend-swatch-11 { background: #2f80ed; }
+
+.treemap-tooltip[hidden] {
+  display: none;
+}
+
 .duration-legend i {
   display: block;
   flex: 0 0 auto;
